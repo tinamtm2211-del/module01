@@ -1,0 +1,8 @@
+| Action | Owner | Deadline |
+| --- | --- | --- |
+| Send 3D renders of the 3 lamps in matt brass finish | Sofia Reyes | Within 3 days (from 2 days ago, i.e. tomorrow) |
+| Produce 3 prototypes in matt brass finish | Thomas Petit | In 10 days (from yesterday) |
+| Confirm exact number of glass globes (1,500 or 1,800) to lock carrier slot | Aiko Nguyen / Thomas Petit (with client decision) | Within 4 days (6 days from 2 days ago) |
+| Prepare packaging with the new Bazar Betelgeuse logo and clarify deadline/approval | Sofia Reyes | Before new logo rollout in 10 days (12 days from 2 days ago) / before printing |
+| Send AUBE status update (where we are, risks, suggestions) ahead of management committee | You (Project Manager) | Before management committee in 2 days (3 days from yesterday at 9am) |
+| Schedule a call with Helena Brandt and give a firm answer on quantities (1,500 at launch vs. up to 1,800 / +300 extra after launch) | You (Project Manager) | Within the next few days |
